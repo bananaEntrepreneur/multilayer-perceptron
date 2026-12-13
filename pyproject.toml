@@ -2,16 +2,9 @@
 name = "multilayer-perceptron"
 version = "0.1.0"
 description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "bananaEntrepreneur", email = "artem.kabatov22@gmail.com" }
-]
 requires-python = ">=3.14"
-dependencies = []
-
-[project.scripts]
-multilayer-perceptron = "multilayer_perceptron:main"
-
-[build-system]
-requires = ["uv_build>=0.12.7,<0.13.0"]
-build-backend = "uv_build"
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+]
